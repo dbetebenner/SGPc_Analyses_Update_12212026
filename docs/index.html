@@ -2816,14 +2816,14 @@ One theorem, two readings
 Q-Q and P-P comparisons are functions of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> only.</p>
 </div><div class="column" style="width:50%;">
 <p><strong>The coupling, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.</strong> Who is where, by rank.<br>
-A growth percentile is a function of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> only: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>∂</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">\partial C(u,v)/\partial u</annotation></semantics></math>.</p>
+At fixed reference ranks, the conditional CDF comes from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> only: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>∂</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">\partial C(u,v)/\partial u</annotation></semantics></math>.</p>
 </div></div>
 <div class="di-takeaway">
 <p>Report the margins and the coupling and nothing about the pair is left out. Report one and the other is still free.</p>
 </div>
 <aside class="notes">
 <p>Plain language: take any before and after data. Write down the two histograms. Then write down how ranks before connect to ranks after. You have written down everything.</p>
-<p>“Function of C only” holds when the reference group is the group itself, which is how a state’s own growth percentiles are normed. When a unit is compared with a reference, both groups’ margins enter through their ranks in the reference. The slide after next deals with that case.</p>
+<p>The derivative describes a reference field almost everywhere for continuous ranks. Scoring requires ranks and a tie rule. When a unit is compared with a reference, both groups’ margins enter through their ranks in the reference. The slide after next deals with that case.</p>
 <p>With real, discrete scores the copula is unique only on the ranks that occur. We handle ties explicitly; the appendix says how.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -2932,7 +2932,7 @@ display:block!important;
 <tr class="odd">
 <td>Superiority</td>
 <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mi mathvariant="normal">Pr</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>&gt;</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mrow><mi mathvariant="normal">Pr</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>=</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">A = \Pr(Y &gt; X) + \tfrac12\Pr(Y = X)</annotation></semantics></math></td>
-<td>chance that one student from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> outscores one from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math></td>
+<td>win probability with half credit for ties, comparing an independent draw from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> against one from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math></td>
 <td>the same score order</td>
 </tr>
 <tr class="even">
@@ -2981,7 +2981,7 @@ display:block!important;
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>c</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\tau = 1: \quad c = b</annotation></semantics></math></p>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>: Braun’s share. The share of the unit’s students at whose starting score its Q-Q map is at or above the reference’s.</p>
 </dd>
-<dt>Where between the two does a unit sit? <span class="q-b">Margins and coupling</span></dt>
+<dt>Where does a unit sit relative to the two? <span class="q-b">Margins and coupling</span></dt>
 <dd>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>c</mi><mo>−</mo><msub><mi>e</mi><mi>u</mi></msub></mrow><mrow><mi>b</mi><mo>−</mo><msub><mi>e</mi><mi>u</mi></msub></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{c - e_u}{b - e_u}</annotation></semantics></math></p>
 <p>The coupling ratio. The margins fix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>u</mi></msub><annotation encoding="application/x-tex">e_u</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> moves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
@@ -3004,21 +3004,21 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
-<section id="between-two-limits" class="slide level2">
-<h2>Between two limits</h2>
+<section id="two-reference-cases" class="slide level2">
+<h2>Two reference cases</h2>
 <div class="fig-q">
-<p>With the margins fixed, how far can the coupling move a unit’s growth reading?</p>
+<p>With the margins fixed, how does the coupling move a unit’s growth reading?</p>
 </div>
 <div data-view="coupling-limits">
 
 </div>
 <div class="di-takeaway">
-<p>The margins fix the two ends. Only the coupling says where between them a unit sits.</p>
+<p>The margins fix two reference values. Where a unit sits relative to them depends on the coupling.</p>
 </div>
 <aside class="notes">
 <p>Plain language: here is one school compared with its state. Its scores before and after are fixed, so everything Q-Q and P-P can say is fixed. I now change only how strongly students’ ranks persist.</p>
-<p>At one end, ranks carry nothing over, and the growth reading collapses to current status. At the other, every student keeps their rank, and the growth reading becomes Braun’s comparison of the two Q-Q maps. Real data sit in between, and where they sit is a fact about the coupling that the margins cannot supply.</p>
-<p>These are limits, not bounds: a unit’s reading can fall outside them.</p>
+<p>The Gaussian example gives the school and the state the same τ and varies it for both. Reference independence gives the mean current reference rank. Exact rank preservation in both groups with a right CDF gives a weak map comparison. Equality gets full credit here. This endpoint can jump. The two cases need not bound observational values.</p>
+<p>If a unit’s scores match the state’s exactly at both tests, the reading stays at one half all the way along and is one only at that end, because every comparison is then a tie.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -3126,7 +3126,7 @@ display:block!important;
 
 </div>
 <aside class="notes">
-<p>Different students again. On a scale described as vertical, this step should be positive and orderly. So this edge doubles as a check on that description.</p>
+<p>Different students again. This is a grade step: how far apart two neighbouring grades are in one year. A vertical scale doesn’t promise steady steps, so an unusual one is a question for the test documentation, not a verdict on the scale.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -3295,7 +3295,7 @@ display:block!important;
 <p>The sum is arithmetic. The interaction is information.</p>
 </div>
 <aside class="notes">
-<p>Plain language: go from grade 4 this year to grade 5 next year by either route, and you must arrive at the same place. That is arithmetic, not evidence. We check it because it proves the edges were computed from the same populations: across 120 squares in one program and 96 in the other, the largest discrepancy is 3 × 10⁻¹⁶.</p>
+<p>Plain language: go from grade 4 this year to grade 5 next year by either route, and you must arrive at the same place. That is arithmetic, not evidence. Across 120 and 96 eligible squares the largest discrepancy is at most 4 × 10⁻¹⁶. This checks arithmetic. Check population identifiers and scale versions independently.</p>
 <p>What the arithmetic does not force is the panel on the right: whether the step between two grades is the same this year as last. That is where a change in one grade and not its neighbour shows up. Most of the time it is close to flat.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3323,7 +3323,7 @@ display:block!important;
 <aside class="notes">
 <p>Start with the Q-Q map alone. It sends each score to the score at the same rank a year later. It is tempting to read it as what happens to a student with that score.</p>
 <p>Now add the linked students. The band is where students who held each score actually landed. In the middle of the scale the Q-Q map runs inside the middle half of the students. Toward the top it rises out of it; toward the bottom it falls below the students’ median. Its slope is steeper: across the seven transitions examined, the slope of the students’ median is 0.69 to 0.87 of the Q-Q map’s.</p>
-<p>The reason is regression toward the middle. The Q-Q map assumes every student keeps their rank. Students do not. So it overstates where high scorers land and understates where low scorers land.</p>
+<p>The Q-Q map matches quantiles without pairing students. Imposing rank preservation would turn it into a hypothetical trajectory. The linked conditional medians are flatter on the displayed scores.</p>
 <p>A handful of transitions, one grade pair. This is an illustration of the framework, not a survey.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3363,8 +3363,8 @@ What the linked edges show
 </dd>
 <dt>How far off, on average, is a family’s percentile, and for whom? <span class="q-c">Coupling</span></dt>
 <dd>
-<p>mean over students of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mspace width="0.278em"></mspace><mn>100</mn><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><msub><mi>C</mi><mtext mathvariant="normal">family</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>C</mi><mtext mathvariant="normal">empirical</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\;100\,\bigl[C_{\text{family}}(v \mid u) - C_{\text{empirical}}(v \mid u)\bigr]</annotation></semantics></math></p>
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>,</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u, v</annotation></semantics></math>: a student’s earlier and later rank; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>∂</mi><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>∂</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">C(v \mid u) = \partial C(u,v)/\partial u</annotation></semantics></math>. A signed mean, within each tenth of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>.</p>
+<p>mean over students of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mspace width="0.278em"></mspace><mn>100</mn><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><msub><mi>C</mi><mtext mathvariant="normal">family</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>C</mi><mtext mathvariant="normal">Bernstein</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\;100\,\bigl[C_{\text{family}}(v \mid u) - C_{\text{Bernstein}}(v \mid u)\bigr]</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>,</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u, v</annotation></semantics></math>: a student’s earlier and later rank; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>∣</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>∂</mi><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>∂</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">C(v \mid u) = \partial C(u,v)/\partial u</annotation></semantics></math>. Bernstein: the smoothed empirical copula. A signed mean, within each tenth of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>.</p>
 </dd>
 </dl>
 </div>
@@ -3383,8 +3383,8 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
-<section id="dependence-weakens-with-time-and-in-proportion" class="slide level2">
-<h2>Dependence weakens with time, and in proportion</h2>
+<section id="dependence-weakens-with-time" class="slide level2">
+<h2>Dependence weakens with time</h2>
 <div class="fig-q">
 <p>How fast do ranks lose their hold as years pass?</p>
 </div>
@@ -3392,11 +3392,11 @@ display:block!important;
 
 </div>
 <div class="di-takeaway">
-<p>The rate of fading may carry from one state test to another. The level does not.</p>
+<p>On summative tests, fading was similar in two states but the level was not. Check both before borrowing a coupling.</p>
 </div>
 <aside class="notes">
 <p>Plain language: the further apart two tests are, the less the first tells you about the second. On the summative tests, ranks after five years keep 86% of their one-year strength in English language arts and 79% in mathematics. In a different state with a long linked record the figures are 83% and 82%.</p>
-<p>So the rate of decay is close, even though the level is lower by 0.05 to 0.07. If you need to borrow a coupling for a program with no linked students, borrow the decay, not the level.</p>
+<p>So the rate of decay is close, even though the level is lower by 0.05 to 0.07. If you need to borrow a coupling for a program with no linked students, validate both decay and level before transport.</p>
 <p>The language proficiency assessment is the counterexample: it keeps only 52%. Nothing here transports automatically.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3419,7 +3419,7 @@ display:block!important;
 
 </div>
 <div class="di-takeaway">
-<p>A single best family for a program is an artifact of pooling its periods.</p>
+<p>Pooling periods can conceal changes in the AIC leader.</p>
 </div>
 <aside class="notes">
 <p>Plain language: we fitted the same set of parametric families everywhere and asked, by AIC, which one the data prefer. The answer changes when the test changes.</p>
@@ -3457,7 +3457,7 @@ display:block!important;
 </div>
 </div></div>
 <div class="di-takeaway">
-<p>We report growth from the empirical copula. Parametric families are benchmarks, judged by their percentile error.</p>
+<p>We report growth from the Bernstein-smoothed empirical copula. Parametric families are benchmarks, judged by their percentile error.</p>
 </div>
 <aside class="notes">
 <p>Plain language: AIC picks the least bad shape. It does not say whether the shape is good enough for a student’s percentile.</p>
@@ -3542,11 +3542,11 @@ display:block!important;
 
 </div>
 <div class="di-takeaway">
-<p>Across a new scale, the coupling is the only reading there is.</p>
+<p>Linked rank dependence remains observable across a scale break.</p>
 </div>
 <aside class="notes">
-<p>Plain language: the scale breaks in this program came in years 7, 11 and 17. The first two barely moved how well ranks persist. The last lowered it: −0.031 in English language arts and −0.023 in mathematics, after adjusting for grade, span and period, against a residual spread of 0.012 to 0.019.</p>
-<p>A marginal analysis has nothing to say here, because there is no common scale across the break. The coupling is the only reading left, and it separates two breaks from one that was different. Why it was different, whether the scale, the standards or the processing, is not established here.</p>
+<p>Plain language: the scale breaks in this program came in years 7, 11 and 17. The first two barely moved how well ranks persist. The last lowered it: −0.031 in English language arts and −0.023 in mathematics, after adjusting for grade, span and period, against a residual spread of 0.011 to 0.016.</p>
+<p>Keep the native margins. Withhold shared-threshold comparisons without a bridge. Rank dependence distinguishes the final break, which coincides with the last destination year. Why it was different, whether the scale, the standards or the processing, is not established here.</p>
 <p>The standard errors on these figures are optimistic, because the same students appear in several transitions.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3592,7 +3592,7 @@ What the distributions show
 <dt>Does each grade score above the one below it, every year? <span class="q-m">Margins</span></dt>
 <dd>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>A</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo>→</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d_A(g \to g+1) &gt; 0</annotation></semantics></math></p>
-<p>It should, if the scale is vertical.</p>
+<p>A vertical scale does not promise it. A break in the pattern is a question.</p>
 </dd>
 </dl>
 </div>
@@ -3658,7 +3658,7 @@ display:block!important;
 <p>A widening gap and high growth are different findings. The lattice reports both, and does not let one stand in for the other.</p>
 </div>
 <aside class="notes">
-<p>Plain language: a gap can widen because students in one place pulled ahead, or because the students who were already ahead stayed ahead on a scale that spreads out. The marginal reading cannot tell you which.</p>
+<p>A rank gap can change with composition or relative performance. A shared strictly increasing stretch alone preserves the ordering and the half-tie win probability.</p>
 <p>For State F the largest group is “none”: no change we can distinguish.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3672,8 +3672,8 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
-<section id="the-lattice-questions-the-scale" class="slide level2">
-<h2>The lattice questions the scale</h2>
+<section id="two-grade-steps-worth-a-question" class="slide level2">
+<h2>Two grade steps worth a question</h2>
 <div class="fig-q">
 <p>Does each grade score above the one below it, every year?</p>
 </div>
@@ -3684,9 +3684,9 @@ display:block!important;
 <p>Two open questions for the test documentation, raised by the edges nobody usually looks at.</p>
 </div>
 <aside class="notes">
-<p>Plain language: if a scale is vertical, students in the next grade up should score higher, by a sensible amount, every time.</p>
-<p>In two places they do not. In years 11 to 16 the mathematics steps between the upper grades almost vanish, and they return on the new scale in year 17. On the language assessment, grade 6 scores below grade 5 in every year until the new scale in year 10.</p>
-<p>I am not saying the scales are wrong. There may be good reasons, such as who is still in the program at each grade. These are questions for the technical reports, and we have not settled them. The point is that nobody set out to test the scales. The lattice raised the questions because it reads every edge.</p>
+<p>Plain language: we compare neighbouring grades in the same year and ask how far apart they are. Nothing says the answer must be large, or the same each year. A vertical scale doesn’t promise that. But a pattern that appears and disappears is worth a question.</p>
+<p>Two stand out. In years 11 to 16 the mathematics steps between the upper grades almost vanish, and they return on the new scale in year 17. On the language assessment, grade 6 scores below grade 5 in every year until the new scale in year 10.</p>
+<p>I am not saying the scales are wrong. The measure here uses only the order of the scores, so stretching or squeezing the score units for both grades alike cannot produce this. Where the grades were placed relative to each other could, and so could a change of test form or who is still in the program at each grade. These are questions for the technical reports, and we have not settled them. The point is that nobody set out to test the scales. The lattice raised the questions because it reads every edge.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -3751,20 +3751,21 @@ display:block!important;
 <div class="column" style="width:54%;">
 <p>Without linked students, growth is estimated by assuming that within a unit it does not depend on where a student started. With linked students we can test that.</p>
 <ul>
-<li><strong>As a hypothesis it fails.</strong> Rejected in 29.3% to 32.9% of district comparisons in mathematics, against 8.0% to 9.6% when labels are shuffled.</li>
-<li><strong>The mean mostly survives it.</strong> Drop the pairing among the same students and re-estimate: typical error 1.2 to 2.0 points, against a real spread between districts of 6 to 10.</li>
-<li><strong>Who is tested matters more.</strong> Use each year’s full cross-section, as an analysis without links must: 2.4 to 3.5.</li>
-<li><strong>The obvious repair is worse.</strong> Letting growth vary with prior rank: 3.0 to 4.6.</li>
+<li><strong>Linear tilt flags exceed the shuffled rate.</strong> Rejected in 29.3% to 32.9% of district comparisons in mathematics, against 8.0% to 9.6% when labels are shuffled.</li>
+<li><strong>The mean is still recovered fairly well.</strong> Drop the links, keep the same students, re-estimate: RMSE 1.8 to 2.0 points, against an observed spread between districts of 9.0 to 10.3.</li>
+<li><strong>With everyone tested, the error is larger.</strong> Using each year’s full cross-section, as an analysis without links must use: 3.1 to 3.5.</li>
+<li><strong>The obvious repair does no better here.</strong> Letting growth vary with prior rank: 3.8 to 4.6, and it could be fitted for fewer districts.</li>
 </ul>
+<p>These errors are for mathematics. In English language arts they are 1.2 to 1.3, 2.4 to 3.3 and 3.0 to 3.1.</p>
 </div><div class="column" style="width:46%;">
 <div class="di-keypoint">
-<p>Report the mean. Put a band on anything said about particular starting points.</p>
+<p>Report mean recovery error. Prior-specific claims need additional evidence.</p>
 </div>
 </div></div>
 <aside class="notes">
 <p>Plain language: we took data where we know the answer, threw away the links between students, and asked the method to recover the answer.</p>
-<p>We did it twice. First with the same students in both years, which isolates the assumption. Then with everyone tested in each year, which is what an analysis without links really has. The second error is larger, and the extra comes from students entering and leaving, not from the assumption. It is the second number that applies to unlinked data.</p>
-<p>The assumption is false. Some districts do better by their higher scorers, others by their lower scorers. But those tilts mostly cancel in the average, so the average survives.</p>
+<p>We did it twice. First with the same students in both years, which holds membership fixed while testing the reconstruction procedure. Then with everyone tested in each year, which is what an analysis without links really has. The second error is larger, and the extra comes with the change in who is tested. That includes students with no score in the other year as well as those who moved. It is the second number that applies to unlinked data.</p>
+<p>Observed slopes run both ways. A zero slope need not imply independence. Shuffled rejection exceeds nominal size. Even so, the average is recovered with a fairly small error. The average is the only thing we checked.</p>
 <p>That is a fact about means in this program. It would not justify a claim about, say, the lowest-scoring students in a district, which is why those claims carry a band. For the language assessment the test cannot separate a real tilt from noise.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3790,7 +3791,7 @@ display:block!important;
 </colgroup>
 <thead>
 <tr class="header">
-<th>Still linked after</th>
+<th>Linkage index by span</th>
 <th><p>State E</p></th>
 <th><p>State F</p></th>
 </tr>
@@ -3810,14 +3811,14 @@ display:block!important;
 </table>
 </div><div class="column" style="width:50%;">
 <p>On the summative tests, students who leave had <em>lower</em> scores.</p>
-<p>On the language assessment, they had <em>higher</em> scores: they became proficient and left the program.</p>
+<p>On the language assessment, they had <em>higher</em> scores: proficiency exits could contribute. Exit codes remain unchecked.</p>
 </div></div>
 <div class="di-takeaway">
-<p>The coupling is read on students who stayed. The lattice carries both margins, all tested and linked, so the difference is always in view.</p>
+<p>The index is the geometric mean of the two roster shares. Dependence uses valid pairs. The lattice carries both margins, all tested and linked, so the difference is always in view.</p>
 </div>
 <aside class="notes">
 <p>Plain language: growth can be measured only for students we see twice, and they are not a random sample.</p>
-<p>On the summative tests leavers scored lower by a median of 0.38 standard deviations in English language arts and 0.42 in mathematics. On the language assessment the sign reverses, because leaving is the goal.</p>
+<p>On the summative tests leavers scored lower by a median of 0.38 standard deviations in English language arts and 0.42 in mathematics. On the language assessment the sign reverses. Students who reach proficiency leave that program, which could contribute, but exit codes have not been checked.</p>
 <p>That is why each cohort edge carries two versions of its margins.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -3935,7 +3936,7 @@ display:block!important;
 </table>
 </div><div class="column" style="width:46%;">
 <p>NAEP and TIMSS test grade 4, then grade 8 four years later: the same birth cohort, different students.</p>
-<p>The lattice is the same. One reading on one kind of edge is missing, so we supply it: a copula calibrated where students are linked, declared in advance, and varied to show what depends on it.</p>
+<p>Unlinked margins leave the pairing unknown. Fit a subgroup regime in fixed reference coordinates under a transported kernel and an explicit independence restriction. Report fit and sensitivity.</p>
 </div></div>
 <div class="di-takeaway">
 <p>Longitudinal inference without longitudinal data is this lattice with the coupling declared instead of observed.</p>
@@ -4027,15 +4028,15 @@ display:block!important;
 <p><strong>What is shown here.</strong> Keeping them apart found things a single reading would have missed:</p>
 <ul>
 <li>one scale break that came with a change in the coupling, and two that did not;</li>
-<li>grade steps that do not behave like a vertical scale;</li>
+<li>two unusual grade steps, to check against the test documentation;</li>
 <li>opposite tails in mathematics and language proficiency;</li>
-<li>a mean that survives an assumption that fails.</li>
+<li>a district mean recovered fairly well under an assumption that fails.</li>
 </ul>
 </div><div class="column" style="width:50%;">
 <p><strong>What is not shown.</strong></p>
 <ul>
 <li>That it holds beyond the states examined.</li>
-<li>What counts as a <em>signal</em>: reference periods and thresholds are not yet set.</li>
+<li>What counts as a <em>signal</em>: thresholds are not yet set.</li>
 <li>Growth against a frozen reference, so that growth trend can be read as a change.</li>
 <li>Causes. Nothing here says why anything moved.</li>
 </ul>
@@ -4201,7 +4202,7 @@ display:block!important;
 <h2>The coupling readings</h2>
 <div class="columns">
 <div class="column" style="width:50%;">
-<p><strong>Empirical copula.</strong> Joint score mass on the ranks that occur, spread evenly within each tied cell (the checkerboard copula).</p>
+<p><strong>Empirical copula.</strong> Joint score mass on the ranks that occur, spread evenly within each tied cell (the checkerboard copula). <em>Bernstein</em>: a smoothed version, used for reported growth and as the comparator for percentile error.</p>
 <p><strong>Dependence.</strong> Kendall’s <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>τ</mi><mi>b</mi></msub><annotation encoding="application/x-tex">\tau_b</annotation></semantics></math>, corrected for ties; Spearman’s <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>.</p>
 <p><strong>Persistence in the tails.</strong> <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><msub><mi>L</mi><mi>q</mi></msub></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mrow><mi mathvariant="normal">Pr</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>V</mi><mo>≤</mo><mi>q</mi><mo>∣</mo><mi>U</mi><mo>≤</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><msub><mi>R</mi><mi>q</mi></msub></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mrow><mi mathvariant="normal">Pr</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>V</mi><mo>&gt;</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo>∣</mo><mi>U</mi><mo>&gt;</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned} L_q &amp;= \Pr(V \le q \mid U \le q) \\[6pt] R_q &amp;= \Pr(V &gt; 1-q \mid U &gt; 1-q) \end{aligned}</annotation></semantics></math></p>
 </div><div class="column" style="width:50%;">
@@ -4290,8 +4291,8 @@ display:block!important;
 </section>
 <section id="percentile-error-by-family" class="slide level2">
 <h2>Percentile error by family</h2>
-<p class="tbl-note">Percentile points, family minus empirical copula; sorted by the larger of the two end errors.</p>
-<div class="scroll-table" tabindex="0" role="region" aria-label="Family percentile minus empirical percentile in the lowest and highest prior tenth" data-prevent-swipe onkeydown="if(/^(Arrow(Up|Down|Left|Right)|Page(Up|Down)|Home|End| )$/.test(event.key))event.stopPropagation()">
+<p class="tbl-note">Percentile points, family minus the Bernstein-smoothed empirical copula; sorted by the larger of the two end errors. The raw empirical copula is compared with it too, so its row is not zero. In a program where that row is large, read small family errors with care.</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="Family percentile minus Bernstein percentile in the lowest and highest prior tenth" data-prevent-swipe onkeydown="if(/^(Arrow(Up|Down|Left|Right)|Page(Up|Down)|Home|End| )$/.test(event.key))event.stopPropagation()">
 <table data-quarto-disable-processing="true">
 <thead><tr><th scope="col">Program</th><th scope="col">Content</th><th scope="col">Family</th><th scope="col">Lowest prior tenth</th><th scope="col">Highest prior tenth</th><th scope="col">All tenths, signed mean</th></tr></thead>
 <tbody>
@@ -4432,7 +4433,7 @@ display:block!important;
 
 </div>
 <aside class="notes">
-<p>All students tested and linked students, side by side. On the language assessment the two differ, because students who become proficient leave.</p>
+<p>All students tested and linked students, side by side. On the language assessment the two differ. Proficiency exits could contribute; exit codes have not been checked.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -6891,7 +6892,7 @@ window.LATTICE_DECK_DATA = {"schema":"lattice.deck_data.v1","variant":"shareable
     vertical: {
       kind: 'Vertical edge', title: 'Grade step',
       who: 'Adjacent grades, same year: different students.',
-      ask: 'How large is the gap between grades, and does the vertical scale hold up?',
+      ask: 'How large is the gap between grades, and does it change from year to year?',
       coupling: null
     },
     diagonal: {
@@ -8745,9 +8746,9 @@ window.LATTICE_DECK_DATA = {"schema":"lattice.deck_data.v1","variant":"shareable
     var rowGap = 8, rowH = c.half ? (H - 30 - rowGap * (n - 1)) / n : H - 34;
     var L = 48, R = 222;
     var key = c.LV.html('div', 'ev-key', c.root);
-    key.textContent = c.half ? 'Mean bias vs empirical copula, percentile points' :
-      'Mean bias against the empirical (Bernstein) copula, percentile points, by prior-score decile (1 lowest, 10 highest)';
-    var P = svgOf(c, null, H, 'Mean percentile bias against the empirical copula by prior decile, one panel per content');
+    key.textContent = c.half ? 'Mean bias vs Bernstein copula, percentile points' :
+      'Mean bias against the Bernstein copula, percentile points, by prior-score decile (1 lowest, 10 highest)';
+    var P = svgOf(c, null, H, 'Mean percentile bias against the Bernstein copula by prior decile, one panel per content');
     var table = [], twins = {};
     groups.forEach(function (grp, i) {
       var x = c.half ? 0 : i * (colW + colGap), top = c.half ? i * (rowH + rowGap) : 0;
@@ -8801,7 +8802,7 @@ window.LATTICE_DECK_DATA = {"schema":"lattice.deck_data.v1","variant":"shareable
       });
     });
     var minor = Object.keys(twins);
-    note(c, (c.half ? '' : 'Zero: the same percentile as the empirical copula. ') + 'TLL is nonparametric.' +
+    note(c, (c.half ? '' : 'Zero: the same percentile as the Bernstein copula. ') + 'TLL is nonparametric.' +
       (minor.length ? ' Thin grey: ' + (c.half ? 'other families (hover to name).' : minor.map(familyName).join(', ') + ' (hover or focus to name).') : ''));
     summary(c, 'Mean percentile bias by family, content and prior decile', ['Content', 'Family', 'Decile', 'Mean bias'], table);
   }
